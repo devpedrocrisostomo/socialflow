@@ -107,12 +107,12 @@ const Login = () => {
           </p>
           <div className="pt-8 border-t border-white/10 flex gap-6 text-xs text-brand-100 font-bold">
             <div>
-              <p className="text-2xl font-bold text-white">100%</p>
-              <p className="uppercase tracking-wider">Seguro e Confiável</p>
+              <p className="text-2xl font-bold text-white">Demo</p>
+              <p className="uppercase tracking-wider">Dados fictícios</p>
             </div>
             <div>
-              <p className="text-2xl font-bold text-white">SaaS</p>
-              <p className="uppercase tracking-wider">Pronto para Produção</p>
+              <p className="text-2xl font-bold text-white">PDF</p>
+              <p className="uppercase tracking-wider">Relatórios</p>
             </div>
           </div>
         </div>

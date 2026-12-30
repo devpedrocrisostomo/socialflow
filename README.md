@@ -6,6 +6,10 @@ Sistema web de gestão para assistência social: famílias, atendimentos, visita
 
 **[Ver demonstração](https://devpedrocrisostomo.github.io/socialflow/)**. A versão publicada funciona em modo demo, com dados fictícios salvos no navegador.
 
+Para entrar na demonstração, use `admin@socialflow.com.br` com a senha `123456`.
+
+![Painel do SocialFlow com indicadores, gráficos e visitas pendentes](docs/painel.png)
+
 ## Funcionalidades
 
 - Cadastro de famílias e membros, com bloqueio de CPF duplicado.
